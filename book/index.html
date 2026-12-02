@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="《出海口》——福州、平潭、泉州七日视觉考察的立体画册，可翻页阅读。">
+<title>出海口 · 闽江流域的三种时间</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="book.css">
+</head>
+<body>
+<div id="stage" aria-label="一本名为《出海口》的精装画册，摊开在书桌上" role="img"></div>
+<div class="vignette"></div>
+
+<header class="top">
+  <div class="brand"><span class="book-title">出海口</span><span class="en">THE RIVER’S MOUTH</span></div>
+  <div class="right">
+  <div class="paper">
+    <button id="paperBtn" class="pill" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="paperMenu" title="纸张质感（P）">
+      <span class="sw" id="paperSw" aria-hidden="true"></span><span class="lbl">纸张</span><span id="paperName">Uncoated</span>
+    </button>
+    <div id="paperMenu" class="menu" role="menu" aria-label="Paper stock" hidden></div>
+  </div>
+  <button id="sound" class="icon-btn" aria-pressed="true" aria-label="翻页音效" title="Page sounds">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M4 9.5h3.2L12 5.5v13l-4.8-4H4z"/>
+      <path class="wave" d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/>
+      <path class="mute" d="M16 9.5l5 5M21 9.5l-5 5"/>
+    </svg>
+  </button>
+  </div>
+</header>
+
+<nav class="dock" aria-label="画册导航">
+  <div class="row">
+    <button id="prev" class="icon-btn" aria-label="Previous page" title="Previous page">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>
+    </button>
+    <div class="where" id="label">Cover</div>
+    <button id="next" class="icon-btn" aria-label="Next page" title="Next page">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg>
+    </button>
+  </div>
+  <div class="dots" id="dots"></div>
+  <p class="hint" id="hint">拖动页角翻页，或点击页面；方向键 ← → 也可以。</p>
+</nav>
+
+<div class="loader" id="loader">
+  <div class="loader-in">
+    <div class="book-title">出海口</div>
+    <div class="bar"><i id="bar"></i></div>
+    <p id="loadtext">Loading pages</p>
+  </div>
+</div>
+<div class="sr" aria-live="polite" id="live"></div>
+<script src="assets/vendor/three-r128.min.js"></script>
+<script src="book-data.js"></script>
+<script src="book.js"></script>
+</body>
+</html>
