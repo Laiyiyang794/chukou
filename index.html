@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>出海口 · 闽江流域的三种时间</title>
+<style>
+  :root {
+    --paper: #f4efe4;
+    --ink: #1c1814;
+    --grey: #6a6156;
+    --brick: #a83c22;
+    --line: rgba(28, 24, 20, .14);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Songti SC", "SimSun", "Noto Serif SC", serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 8vh 7vw;
+  }
+  header { max-width: 780px; }
+  .kicker {
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
+    font-size: 15px;
+    letter-spacing: .02em;
+    color: var(--grey);
+  }
+  h1 {
+    font-size: clamp(38px, 7vw, 68px);
+    font-weight: 400;
+    letter-spacing: .12em;
+    margin: .28em 0 .18em;
+  }
+  .sub { font-size: clamp(15px, 1.6vw, 19px); color: var(--grey); letter-spacing: .06em; }
+  .rule { height: 1px; background: var(--line); margin: 5vh 0 4vh; max-width: 780px; }
+  .cards { display: grid; gap: 18px; max-width: 780px; }
+  a.card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    border: 1px solid var(--line);
+    padding: 22px 24px;
+    transition: background .2s, border-color .2s, transform .2s;
+  }
+  a.card:hover { background: #fbf7ee; border-color: rgba(28,24,20,.32); transform: translateY(-2px); }
+  .card b { display: block; font-size: 20px; font-weight: 400; letter-spacing: .08em; }
+  .card i {
+    display: block;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 14px;
+    color: var(--brick);
+    margin-top: 6px;
+    letter-spacing: .02em;
+  }
+  .card span { display: block; margin-top: 10px; font-size: 14px; line-height: 1.85; color: var(--grey); }
+  footer {
+    margin-top: 6vh;
+    font-size: 12.5px;
+    line-height: 2;
+    color: var(--grey);
+    letter-spacing: .04em;
+    max-width: 780px;
+  }
+  footer em { font-style: normal; color: var(--brick); }
+</style>
+</head>
+<body>
+  <header>
+    <div class="kicker">Fieldwork · 2026</div>
+    <h1>出海口</h1>
+    <div class="sub">闽江流域的三种时间 —— 福州 · 平潭 · 泉州 七日考察</div>
+  </header>
+
+  <div class="rule"></div>
+
+  <div class="cards">
+    <a class="card" href="scroll/">
+      <b>滚动长页版</b>
+      <i>Field notes, 44 screens</i>
+      <span>按“水如何制造福建 → 山与水 → 门与港 → 人的滞留”往下滚，适合手机一次性读完。</span>
+    </a>
+    <a class="card" href="book/">
+      <b>立体画册版</b>
+      <i>A photobook you can hold</i>
+      <span>16 个跨页的 3D 精装书，可拖页角翻页、可换纸张质感，适合电脑上看细节。</span>
+    </a>
+  </div>
+
+  <footer>
+    湖州学院 设计学院 · 2024 级视觉传达设计 · 设计考察作业三<br>
+    照片均为本人考察期间拍摄；标注 <em>AI 生成</em> 的图像用于推测与对照，不作档案使用。
+  </footer>
+</body>
+</html>
